@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Classifieds\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-15 16:46+0000\n"
+"PO-Revision-Date: 2024-11-15 16:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Poedit-KeywordsList: __;__ngettext:1,2;__ngettext_noop:1,2;_c;_e;_ex:1,2c;"
+"_n:1,2;_n_noop:1,2;_nc:4c,1,2;_nx:4c,1,2;_nx_noop:4c,1,2;_x:1,2c;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;gettext;"
+"gettext_noop\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: includes/class-blockstrap-admin-child.php:18
+msgid "Classifieds"
+msgstr ""
+
+#: includes/class-blockstrap-admin-child.php:28
+msgid "BlockStrap Builder"
+msgstr ""
+
+#: includes/class-blockstrap-admin-child.php:29
+msgid "GeoDirectory"
+msgstr ""
+
+#: includes/class-blockstrap-admin-child.php:30
+msgid "UsersWP"
+msgstr ""
+
+#: includes/default-patterns.php:11
+msgid "Default Header"
+msgstr ""
+
+#: includes/default-patterns.php:45
+msgid "Default Footer"
+msgstr ""
+
+#: includes/default-patterns.php:72
+msgid "Hero home"
+msgstr ""
+
+#: includes/default-patterns.php:79 includes/pattern-filters.php:32
+msgid ""
+"Classifieds is a lightweight and minimalist WordPress theme that was built "
+"specifically to work seamlessly with the BlockStrap page builder plugin."
+msgstr ""
+
+#: patterns/hero-home-default.php:11
+msgid "Your Town"
+msgstr ""
+
+#, fuzzy
+#~ msgid "Enter Your Location"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "GT > Location Select"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "Select Location"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "Homepage Location description"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "Location Settings"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "Location database checks"
+#~ msgstr "'Lokácia"
+
+#, fuzzy
+#~ msgid "Select location order"
+#~ msgstr "'Lokácia"
