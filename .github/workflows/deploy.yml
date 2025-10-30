@@ -1,0 +1,29 @@
+name: Deploy wp-content to Strato via SFTP
+
+on:
+  push:
+    branches:
+      - main  # of je werkbranch
+
+jobs:
+  sftp-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Install lftp
+        run: sudo apt-get update && sudo apt-get install lftp -y
+
+      - name: Deploy wp-content via SFTP
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_USERNAME: ${{ secrets.SFTP_USERNAME }}
+          SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          SFTP_PORT: ${{ secrets.SFTP_PORT }}
+        run: |
+          lftp -u $SFTP_USERNAME,$SFTP_PASSWORD -p $SFTP_PORT sftp://$SFTP_HOST <<EOF
+          mirror -R ./wp-content/ /mnt/rid/46/41/58544641/htdocs/hetltson/wordpress_1/app/wp-content/ --exclude-glob uploads/* --parallel=2
+          quit
+          EOF

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * The base configuration for WordPress
  *
@@ -20,22 +21,22 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'dbs14899470' );
+define('DB_NAME', 'dbs14899470');
 
 /** Database username */
-define( 'DB_USER', 'dbu2554687' );
+define('DB_USER', 'root');
 
 /** Database password */
-define( 'DB_PASSWORD', 'YsWusNlAzsJce1dUGW6238AMXsedxvCYtop' );
+define('DB_PASSWORD', '');
 
 /** Database hostname */
-define( 'DB_HOST', 'database-5018886218.webspace-host.com' );
+define('DB_HOST', 'localhost');
 
 /** Database charset to use in creating database tables. */
-define( 'DB_CHARSET', 'utf8' );
+define('DB_CHARSET', 'utf8');
 
 /** The database collate type. Don't change this if in doubt. */
-define( 'DB_COLLATE', '' );
+define('DB_COLLATE', '');
 
 /**#@+
  * Authentication unique keys and salts.
@@ -60,7 +61,7 @@ define('NONCE_SALT',       'eivVGTgJpWClE1HZGAxk95NHLYSucPbARAEWknvOMcCFDJAuz75Y
 /**
  * Other customizations.
  */
-define('WP_TEMP_DIR',dirname(__FILE__).'/wp-content/uploads');
+define('WP_TEMP_DIR', dirname(__FILE__) . '/wp-content/uploads');
 
 
 /**#@-*/
@@ -91,7 +92,7 @@ $table_prefix = 'gtmu_';
  *
  * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
  */
-define( 'WP_DEBUG', false );
+define('WP_DEBUG', false);
 
 /* Add any custom values between this line and the "stop editing" line. */
 
@@ -100,11 +101,11 @@ define( 'WP_DEBUG', false );
 /* That's all, stop editing! Happy publishing. */
 
 /** Absolute path to the WordPress directory. */
-if ( ! defined( 'ABSPATH' ) ) {
-	define( 'ABSPATH', __DIR__ . '/' );
+if (! defined('ABSPATH')) {
+	define('ABSPATH', __DIR__ . '/');
 }
 
 /** Sets up WordPress vars and included files. */
 require_once ABSPATH . 'wp-settings.php';
 
-define( "WP_AUTO_UPDATE_CORE", true );
+define("WP_AUTO_UPDATE_CORE", true);

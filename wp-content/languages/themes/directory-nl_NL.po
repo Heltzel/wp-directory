@@ -1,313 +1,683 @@
-# Translation of Themes - Directory in Dutch
-# This file is distributed under the same license as the Themes - Directory package.
+# Translation of Themes - Directory Starter in Dutch
+# This file is distributed under the same license as the Themes - Directory Starter package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-29 04:18:58+0000\n"
+"PO-Revision-Date: 2024-02-05 14:58:05+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: GlotPress/4.0.1\n"
+"X-Generator: GlotPress/4.0.0-beta.2\n"
 "Language: nl\n"
-"Project-Id-Version: Themes - Directory\n"
+"Project-Id-Version: Themes - Directory Starter\n"
 
 #. Description of the theme
-#: style.css
 #, gp-priority: high
-msgid "Directory is a unique theme concept, for WordPress.org. With Directory Theme you can easily create an online portal and submit your business listings. Directory utilises the power of the WordPress block editor, GeoDirectory and Bootstrap to be able to create a fast loading modern directory site."
-msgstr "Directory is een uniek themaconcept voor WordPress.org. Met directory thema kan je eenvoudig een online portal maken en je bedrijfsvermeldingen indienen. Directory maakt gebruik van de kracht van de WordPress blok-editor, GeoDirectory en bootstrap om een snel ladende moderne directory site te maken."
+msgid "Directory Starter is a starter theme for our GeoDirectory plugin (https://wordpress.org/plugins/geodirectory/), perfect to be edited directly or to create your own child themes. Directory Starter is a fully responsive Directory Theme that has been methodically coded to be lightweight and customisable, we have used all the latest WordPress Customizer options allowing you to customise the look and feel of your site with no coding knowledge. Check out the 1st child theme for DS called Supreme directory (https://wpgeodirectory.com/downloads/supreme-directory/)"
+msgstr "Directory Starter is een startthema voor onze GeoDirectory plugin (https://wordpress.org/plugins/geodirectory/), perfect om te bewerken rechtstreeks of om je eigen sub-thema's te maken. Directory Starter is een volledig responsive Directory thema dat methodisch is gecodeerd om lichtgewicht en aanpasbaar te zijn, we hebben alle nieuwste WordPress Customizer opties gebruikt, zodat je het uiterlijk van je site kunt aanpassen zonder codeerkennis. Bekijk het 1e sub-thema voor DS genaamd Supreme directory (https://wpgeodirectory.com/downloads/supreme-directory/)"
 
 #. Theme Name of the theme
-#: style.css includes/class-blockstrap-admin-child.php:18
 #, gp-priority: high
-msgid "Directory"
-msgstr "Directory"
+msgid "Directory Starter"
+msgstr "Directory Starter"
 
-#: theme.json
-msgctxt "Template part name"
-msgid "Menu Wrapper"
-msgstr "Menu wrapper"
+#: lib/admin/customizer.php:930
+msgid "GeoDirectory Sidebar Position Mobile"
+msgstr "GeoDirectory zijbalk positie mobiel"
 
-#: includes/register-patterns.php:31
-msgid "Menu Wrapper"
-msgstr "Menu wrapper"
+#: lib/admin/customizer.php:912
+msgid "GeoDirectory Sidebar Position"
+msgstr "GeoDirectory zijbalk positie"
 
-#: patterns/main-menu-items.php
-msgctxt "Pattern title"
-msgid "Main Menu Items"
-msgstr "Hoofdmenu items"
+#: lib/admin/customizer.php:899
+msgid "Enable GeoDirectory Sidebar"
+msgstr "GeoDirectory zijbalk inschakelen"
 
-#: includes/class-blockstrap-admin-child.php:28
-msgid "BlockStrap Builder"
-msgstr "BlockStrap Builder"
+#: lib/admin/customizer.php:876
+msgid "Blog Sidebar Position Mobile"
+msgstr "Blog zijbalk positie mobiel"
 
-#: theme.json
-msgctxt "Template part name"
-msgid "GD Archive Item Image"
-msgstr "GD archief item afbeelding"
+#. Template Name of the theme
+msgid "Blank (for page builders)"
+msgstr "Blanco (voor paginabouwers)"
 
-#: theme.json
-msgctxt "Template part name"
-msgid "GD Archive Item List Square"
-msgstr "GD archief item lijst vierkant"
+#: lib/nav.php:109
+msgid "WARNING: Parent menu items (with sub items) are not link-able.  If your parent menu item requires a link then you should also add it as the first child element."
+msgstr "WAARSCHUWING: hoofdmenu items (met sub items) kunnen niet gelinkt worden.  Als je hoofd menu-item een link nodig heeft, moet je het ook als eerste sub-element toevoegen."
 
-#: theme.json
-msgctxt "Template part name"
-msgid "GD Archive Item Simple"
-msgstr "GD archief item eenvoudig"
+#: lib/comments.php:103
+msgid "Your email address will not be published."
+msgstr "Je e-mailadres wordt niet gepubliceerd."
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "Two columns, left sidebar"
-msgstr "Twee kolommen, zijbalk links"
+#: lib/comments.php:92
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "Sla mijn naam, e-mail en site op in deze browser voor de volgende keer dat ik een reactie geef."
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "Two columns, right sidebar"
-msgstr "Twee kolommen, zijbalk rechts"
+#: lib/comments.php:76 lib/comments.php:78
+msgid "Website"
+msgstr "Site"
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "GD Add Listing"
-msgstr "GD vermelding toevoegen"
+#: lib/comments.php:63
+msgid "Email (required)"
+msgstr "E-mail (verplicht)"
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "GD Location"
-msgstr "GD locatie"
+#: lib/comments.php:61
+msgid "Email"
+msgstr "E-mail"
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "GD Single"
-msgstr "GD alleenstaand"
+#: lib/comments.php:48
+msgid "Name (required)"
+msgstr "Naam (verplicht)"
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "GD Search Archive"
-msgstr "GD zoeken archief"
+#: lib/comments.php:46
+msgid "Name"
+msgstr "Naam"
 
-#: theme.json
-msgctxt "Custom template name"
-msgid "GD Archives"
-msgstr "GD archieven"
+#: lib/comments.php:36
+msgid "Review text"
+msgstr "Beoordeling tekst"
 
-#: theme.json
-msgctxt "Duotone name"
-msgid "Dark blue and beige"
-msgstr "Donkerblauw en beige"
+#: lib/comments.php:34
+msgid "Enter your review comments here (required)..."
+msgstr "Geef je beoordelingsreactie hier (vereist)..."
 
-#: theme.json
-msgctxt "Duotone name"
-msgid "Dark blue and light blue"
-msgstr "Donkerblauw en lichtblauw"
+#: lib/admin/customizer.php:722
+msgid "Rounded Large"
+msgstr "Afgerond groot"
 
-#: theme.json
-msgctxt "Color name"
-msgid "Black"
-msgstr "Zwart"
+#: lib/admin/customizer.php:721 lib/admin/customizer.php:725
+msgid "Rounded Medium"
+msgstr "Afgerond medium"
 
-#: theme.json
-msgctxt "Color name"
-msgid "Dark Black"
-msgstr "Donker zwart"
+#: lib/admin/customizer.php:720
+msgid "Rounded Small"
+msgstr "Afgerond klein"
 
-#: theme.json
-msgctxt "Color name"
-msgid "White"
-msgstr "Wit"
+#: lib/admin/customizer.php:714
+msgid "Content Corner Radius"
+msgstr "Inhoud hoek straal"
 
-#: theme.json
-msgctxt "Color name"
-msgid "Dark"
-msgstr "Donker"
+#: lib/admin/customizer.php:694
+msgid "Content Shadow"
+msgstr "Inhoud schaduw"
 
-#: theme.json
-msgctxt "Color name"
-msgid "Light"
-msgstr "Licht"
+#: lib/admin/customizer.php:655
+msgid "Show Border"
+msgstr "Toon rand"
 
-#: theme.json
-msgctxt "Color name"
-msgid "Orange"
-msgstr "Oranje"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Indigo"
-msgstr "Indigo"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Gray Dark"
-msgstr "Grijs donker"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Gray"
-msgstr "Grijs"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Cyan"
-msgstr "Cyaan"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Salmon"
-msgstr "Zalm"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Purple"
-msgstr "Paars"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Danger"
-msgstr "Gevaar"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Warning"
-msgstr "Waarschuwing"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Info"
-msgstr "Info"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Success"
-msgstr "Succes"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Secondary"
-msgstr "Secundair"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Primary"
-msgstr "Primair"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Monospace"
-msgstr "Monospace"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "System Fonts"
-msgstr "Systeem lettertypen"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Montserrat"
-msgstr "Montserrat"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Poppins (Google Font)"
-msgstr "Poppins (Google Font)"
-
-#: theme.json
-msgctxt "Font size name"
-msgid "Extra large"
-msgstr "Extra groot"
-
-#: theme.json
-msgctxt "Font size name"
+#: lib/admin/customizer.php:446 lib/admin/customizer.php:702
 msgid "Large"
 msgstr "Groot"
 
-#: theme.json
-msgctxt "Font size name"
-msgid "medium"
-msgstr "medium"
+#: lib/admin/customizer.php:445 lib/admin/customizer.php:701
+msgid "Medium"
+msgstr "Medium"
 
-#: theme.json
-msgctxt "Font size name"
-msgid "Normal"
-msgstr "Normaal"
-
-#: theme.json
-msgctxt "Font size name"
+#: lib/admin/customizer.php:444 lib/admin/customizer.php:700
+#: lib/admin/customizer.php:705
 msgid "Small"
 msgstr "Klein"
 
-#: includes/register-patterns.php:17
-msgid "Header Transparent"
-msgstr "Transparante header"
+#: lib/admin/customizer.php:443 lib/admin/customizer.php:449
+#: lib/admin/customizer.php:699 lib/admin/customizer.php:719
+msgid "None"
+msgstr "Geen"
 
-#: includes/plugin-functions.php:53
-msgid "No thanks"
-msgstr "Nee bedankt"
+#: lib/admin/customizer.php:438
+msgid "Header Shadow"
+msgstr "Header schaduw"
 
-#: includes/plugin-functions.php:51
-msgid "Install GeoDirectory"
-msgstr "GeoDirectory installeren"
+#: lib/admin/customizer.php:183 lib/admin/customizer.php:661
+msgid "Yes"
+msgstr "Ja"
 
-#: includes/plugin-functions.php:43
-msgid "GeoDirectory is required for the directory functionality. Please install it now to continue."
-msgstr "GeoDirectory is vereist voor de directory functionaliteit. Installeer het nu om verder te gaan."
+#: lib/admin/customizer.php:182 lib/admin/customizer.php:187
+#: lib/admin/customizer.php:660 lib/admin/customizer.php:664
+msgid "No"
+msgstr "Nee"
 
-#: includes/class-blockstrap-admin-child.php:29
-#: includes/plugin-functions.php:42
-msgid "GeoDirectory"
-msgstr "GeoDirectory"
+#: lib/class-downgrade.php:195
+msgid "This will downgrade Directory Starter theme to the latest version 2.0"
+msgstr "Dit zal Directory Starter thema downgraden naar de laatste versie 2.0"
 
-#: includes/downgrade-functions.php:79
-msgid "( If this is a new install you can proceed and ignore this notice )"
-msgstr "(Als dit een nieuwe installatie is, kun je doorgaan en dit bericht negeren)"
+#: lib/class-downgrade.php:192
+msgid "Directory Starter 2.1+ has some huge design improvements, if you are not ready for these or do not want them please downgrade to keep things as they were."
+msgstr "Directory Starter 2.1 heeft enkele enorme ontwerpverbeteringen, als je daar niet klaar voor bent of ze niet wilt, downgrade dan om de dingen te houden zoals ze waren."
 
-#: includes/downgrade-functions.php:75
-msgid "Continue with v3 block theme"
-msgstr "Verder met v3 blok thema"
+#: lib/class-downgrade.php:161
+msgid "This will downgrade Supreme Directory theme to the latest version 2.0"
+msgstr "Dit zal Supreme Directory thema downgraden naar de laatste versie 2.0"
 
-#: includes/downgrade-functions.php:72
-msgid "OR"
-msgstr "OF"
+#: lib/class-downgrade.php:158
+msgid "Supreme Directory 2.1+ has some huge design improvements, if you are not ready for these or do not want them please downgrade to keep things as they were."
+msgstr "Supreme Directory 2.1 heeft een aantal enorme ontwerpverbeteringen, als je daar niet klaar voor bent of ze niet wilt, downgrade dan om de dingen te houden zoals ze waren."
 
-#: includes/downgrade-functions.php:70
-msgid "Downgrade to latest v2.8"
-msgstr "Downgrade naar nieuwste v2.8"
+#: lib/class-downgrade.php:128 lib/class-downgrade.php:162
+#: lib/class-downgrade.php:196
+msgid "I'm OK with this, Remove Notice"
+msgstr "Ik ben oké met dit, verwijder bericht"
 
-#: includes/downgrade-functions.php:68
-msgid "This will downgrade directory to the latest version 2"
-msgstr "Hierdoor wordt folder gedowngrade naar de nieuwste versie 2"
+#: lib/class-downgrade.php:127 lib/class-downgrade.php:161
+#: lib/class-downgrade.php:195
+msgid "Downgrade to latest v2.0"
+msgstr "Downgrade naar laatste v2.0"
 
-#: includes/downgrade-functions.php:67
-msgid "Not ready? no problem"
-msgstr "Niet klaar? Geen probleem"
+#: lib/class-downgrade.php:127
+msgid "This will downgrade Whoop theme to the latest version 2.0"
+msgstr "Dit zal Whoop thema downgraden naar de laatste versie 2.0"
 
-#. translators: %1$s: Opening link tag %2$s PHP Closing link tag.
-#: includes/downgrade-functions.php:63
-msgid "Version 3 of Directory theme has changed to be a block theme, this will require manual work to recreate your current layout. %1$sLearn more.%2$s"
-msgstr "Versie 3 van het thema van de folder heeft het thema veranderd in een blok thema. Dit vereist handmatig werk om je huidige lay-out opnieuw te maken. %1$sLees meer.%2$s"
+#: lib/class-downgrade.php:124
+msgid "Whoop theme 2.1+ has some huge design improvements, if you are not ready for these or do not want them please downgrade to keep things as they were."
+msgstr "Whoop thema 2.1 heeft een aantal enorme design verbeteringen, als je daar niet klaar voor bent of ze niet wilt dan graag een downgrade om de dingen te houden zoals ze waren."
 
-#: includes/downgrade-functions.php:56
+#: lib/class-downgrade.php:123 lib/class-downgrade.php:157
+#: lib/class-downgrade.php:191
 msgid "Immediate attention required"
 msgstr "Onmiddellijke aandacht vereist"
 
-#: includes/downgrade-functions.php:51
-msgid "Directory Theme Notice"
-msgstr "Directory thema bericht"
+#: searchform.php:15
+msgctxt "submit button"
+msgid "Search"
+msgstr "Zoeken"
+
+#: searchform.php:10
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Zoeken &hellip;"
+
+#: searchform.php:9
+msgctxt "label"
+msgid "Search for:"
+msgstr "Zoeken naar:"
+
+#: lib/sidebars.php:67
+msgid "Full width bottom widget area."
+msgstr "Volledig breed onderste widgetgebied."
+
+#: lib/sidebars.php:65
+msgid "GD Bottom"
+msgstr "GD Bodem"
+
+#: lib/sidebars.php:57
+msgid "Sidebar for GeoDirectory pages."
+msgstr "Zijbalk voor GeoDirectory pagina's."
+
+#: lib/sidebars.php:55
+msgid "GD Sidebar"
+msgstr "GD zijbalk"
+
+#: lib/sidebars.php:46
+msgid "Full width top widget area."
+msgstr "Widgetgebied over de volle breedte bovenaan."
+
+#: lib/sidebars.php:44
+msgid "GD Top"
+msgstr "GD Top"
+
+#: lib/gd.php:94
+msgid "Lost your password?"
+msgstr "Wachtwoord vergeten?"
+
+#: lib/gd.php:86
+msgid "Register"
+msgstr "Registreren"
+
+#: lib/gd.php:75
+msgid "Logout"
+msgstr "Uitloggen"
+
+#: lib/gd.php:73
+msgid "My Dashboard"
+msgstr "Mijn dashboard"
+
+#: lib/gd.php:13
+msgid "Warning: Only GeoDirectory v2 should be used with the Directory Starter v2 theme."
+msgstr "Waarschuwing: alleen GeoDirectory v2 moet worden gebruikt met het Directory Starter v2 thema."
+
+#. Template Name of the theme
+msgid "GD Page"
+msgstr "GD pagina"
+
+#: lib/sidebars.php:33
+msgid "Sidebar for WooCommerce."
+msgstr "Zijbalk voor WooCommerce."
+
+#: lib/sidebars.php:31
+msgid "Sidebar WooCommerce"
+msgstr "Zijbalk WooCommerce"
+
+#: lib/admin/customizer.php:840
+msgid "Enable WooCommerce Sidebar"
+msgstr "Inschakelen WooCommerce zijbalk"
+
+#: lib/init.php:143
+msgid "Copyright &copy; %1$s %2$s %3$s Theme %4$s"
+msgstr "Copyright &kopie; %1$s %2$s %3$s Thema %4$s"
+
+#: lib/admin/customizer.php:1141
+msgid "Copyright"
+msgstr "Copyright"
+
+#. Template Name of the theme
+msgid "Full Width Page"
+msgstr "Volledige breedte pagina"
+
+#: lib/sidebars.php:22
+msgid "Sidebar for pages."
+msgstr "Zijbalk voor pagina's."
+
+#: lib/sidebars.php:20
+msgid "Sidebar Page"
+msgstr "Zijbalk pagina"
+
+#: lib/sidebars.php:12
+msgid "Sidebar for blog pages, can be enabled from customizer Body>Sidebar"
+msgstr "Zijbalk voor blog pagina's, kan worden ingeschakeld via customizer Body>Zijbalk"
+
+#: lib/sidebars.php:10
+msgid "Sidebar Blog"
+msgstr "Zijbalk blog"
+
+#: lib/init.php:144
+msgid " - Powered by %s."
+msgstr " - Aangedreven door %s."
+
+#: lib/init.php:142
+msgid "WordPress"
+msgstr "WordPress"
+
+#: lib/config.php:16
+msgid ". All rights reserved."
+msgstr ". Alle rechten voorbehouden."
+
+#: lib/config.php:16
+msgid "Copyright &copy; "
+msgstr "Copyright &kopie; "
+
+#: lib/admin/customizer.php:980 lib/admin/customizer.php:1166
+msgid "Text Color"
+msgstr "Tekstkleur"
+
+#: lib/admin/customizer.php:858
+msgid "Blog Sidebar Position"
+msgstr "Blog zijbalk positie"
+
+#: lib/admin/customizer.php:822
+msgid "Enable Blog Sidebar"
+msgstr "Blog zijbalk inschakelen"
+
+#: lib/admin/customizer.php:806 lib/admin/customizer.php:808
+msgid "Sidebar"
+msgstr "Zijbalk"
+
+#: lib/libraries/wp-bootstrap-comments.php:55
+msgid "Reply"
+msgstr "Beantwoord"
+
+#: lib/admin/customizer.php:305
+msgid "Header Top Background Color"
+msgstr "Achtergrondkleur header boven"
+
+#: lib/admin/customizer.php:288
+msgid "Header Top Link Hover Color"
+msgstr "Header top link hover kleur"
+
+#: lib/admin/customizer.php:271
+msgid "Header Top Link Color"
+msgstr "Header top link kleur"
+
+#: lib/admin/customizer.php:254
+msgid "Header Top Text Color"
+msgstr "Header boven tekstkleur"
+
+#: lib/admin/customizer.php:236
+msgid "Enable Header Top Section"
+msgstr "Schakel header top secties in"
+
+#: lib/admin/customizer.php:220 lib/admin/customizer.php:222 lib/nav.php:8
+msgid "Header Top"
+msgstr "Header boven"
+
+#: comments.php:88
+msgid "Post Comment"
+msgstr "Plaats reactie"
+
+#: comments.php:87
+msgid "Leave a Comment"
+msgstr "Laat reactie achter"
+
+#: single.php:45
+msgid "Previous post:"
+msgstr "Vorig bericht:"
+
+#: single.php:42
+msgid "Next post:"
+msgstr "Volgend bericht:"
+
+#: lib/sidebars.php:116
+msgid "Sidebar Footer 4."
+msgstr "Zijbalk footer 4."
+
+#: lib/sidebars.php:114
+msgid "Sidebar Footer 4"
+msgstr "Zijbalk footer 4"
+
+#: lib/sidebars.php:104
+msgid "Sidebar Footer 3."
+msgstr "Zijbalk footer 3."
+
+#: lib/sidebars.php:102
+msgid "Sidebar Footer 3"
+msgstr "Zijbalk footer 3"
+
+#: lib/sidebars.php:92
+msgid "Sidebar Footer 2."
+msgstr "Zijbalk footer 2."
+
+#: lib/sidebars.php:90
+msgid "Sidebar Footer 2"
+msgstr "Zijbalk footer 2"
+
+#: lib/sidebars.php:80
+msgid "Sidebar Footer 1."
+msgstr "Zijbalk footer 1."
+
+#: lib/sidebars.php:78
+msgid "Sidebar Footer 1"
+msgstr "Zijbalk footer 1"
+
+#: lib/nav.php:4
+msgid "Footer Links"
+msgstr "Footer Links"
+
+#: lib/nav.php:3
+msgid "Primary Menu"
+msgstr "Primair menu"
+
+#: lib/entrymeta.php:62
+msgid "% Comments"
+msgstr "% reacties"
+
+#: lib/entrymeta.php:62
+msgid "1 Comment"
+msgstr "1 reactie"
+
+#: lib/entrymeta.php:62
+msgid "Leave a comment"
+msgstr "Een reactie plaatsen"
+
+#: lib/entrymeta.php:54
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Tags"
+
+#: lib/entrymeta.php:46
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Categorieën"
+
+#: lib/entrymeta.php:42 lib/entrymeta.php:51
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#: lib/entrymeta.php:36
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Auteur"
+
+#: lib/entrymeta.php:27
+msgctxt "Used before publish date."
+msgid "Posted"
+msgstr "Geplaatst"
+
+#: lib/entrymeta.php:10
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Format"
+
+#: lib/entrymeta.php:4
+msgid "Featured"
+msgstr "Aanbevolen"
+
+#: lib/libraries/wp-bootstrap-comments.php:66
+msgid "Your comment is awaiting moderation."
+msgstr "Je reactie wacht op moderatie."
+
+#: lib/comments.php:14
+msgid "Newer Comments"
+msgstr "Nieuwere reacties"
+
+#: lib/comments.php:10
+msgid "Older Comments"
+msgstr "Oudere reacties"
+
+#: lib/comments.php:7
+msgid "Comment navigation"
+msgstr "Reactie navigatie"
+
+#: lib/admin/customizer.php:1258
+msgid "Copyright Section Border Color"
+msgstr "Copyright sectie randkleur"
+
+#: lib/admin/customizer.php:1242
+msgid "Copyright Section Background Color"
+msgstr "Copyright sectie achtergrondkleur"
+
+#: lib/admin/customizer.php:1103
+msgid "Footer Section Border Bottom Color"
+msgstr "Footer sectie rand onderste kleur"
+
+#: lib/admin/customizer.php:1087
+msgid "Footer Section Border Top Color"
+msgstr "Footer sectie rand top kleur"
+
+#: lib/admin/customizer.php:1071
+msgid "Footer Section Background Color"
+msgstr "Achtergrondkleur footer sectie"
+
+#: lib/admin/customizer.php:784
+msgid "Line Height"
+msgstr "Lijnhoogte"
+
+#: lib/admin/customizer.php:767
+msgid "Font Size"
+msgstr "Lettertype grootte"
+
+#: lib/admin/customizer.php:750
+msgid "Font Family"
+msgstr "Tekensetfamilie"
+
+#: lib/admin/customizer.php:677
+msgid "Content Box Border Color"
+msgstr "Inhoud box rand kleur"
+
+#: lib/admin/customizer.php:643
+msgid "Content Box Background Color"
+msgstr "Achtergrondkleur inhoudsbox"
+
+#: lib/admin/customizer.php:608 lib/admin/customizer.php:1044
+#: lib/admin/customizer.php:1215
+msgid "Link Visited Color"
+msgstr "Kleurlink bezochte kleur"
+
+#: lib/admin/customizer.php:592 lib/admin/customizer.php:1028
+#: lib/admin/customizer.php:1199
+msgid "Link Hover Color"
+msgstr "Link hover kleur"
+
+#: lib/admin/customizer.php:576 lib/admin/customizer.php:1012
+#: lib/admin/customizer.php:1183
+msgid "Link Color"
+msgstr "Link kleur"
+
+#: lib/admin/customizer.php:560 lib/admin/customizer.php:996
+msgid "h1 to h6 Color"
+msgstr "h1 t/m h6 kleur"
+
+#: lib/admin/customizer.php:543
+msgid "Body Color"
+msgstr "Body kleur"
+
+#: lib/admin/customizer.php:480
+msgid "Primary Menu - Sub menu Background hover Color"
+msgstr "Primair menu - submenu achtergrond hover kleur"
+
+#: lib/admin/customizer.php:463
+msgid "Primary Menu - Sub menu Background Color"
+msgstr "Primair menu - submenu achtergrondkleur"
+
+#: lib/admin/customizer.php:420
+msgid "Header Background Color"
+msgstr "Achtergrondkleur kop"
+
+#: lib/admin/customizer.php:392
+msgid "Header Link Hover Color"
+msgstr "Header link hover kleur"
+
+#: lib/admin/customizer.php:375
+msgid "Header Link Color"
+msgstr "Header link kleur"
+
+#: lib/admin/customizer.php:328
+msgid "Upload a logo to replace the default site name and description in the header"
+msgstr "Upload een logo ter vervanging van de standaard sitenaam en beschrijving in de header"
+
+#: lib/admin/customizer.php:187 lib/admin/customizer.php:240
+#: lib/admin/customizer.php:257 lib/admin/customizer.php:274
+#: lib/admin/customizer.php:291 lib/admin/customizer.php:308
+#: lib/admin/customizer.php:378 lib/admin/customizer.php:395
+#: lib/admin/customizer.php:423 lib/admin/customizer.php:449
+#: lib/admin/customizer.php:466 lib/admin/customizer.php:483
+#: lib/admin/customizer.php:546 lib/admin/customizer.php:563
+#: lib/admin/customizer.php:579 lib/admin/customizer.php:595
+#: lib/admin/customizer.php:611 lib/admin/customizer.php:646
+#: lib/admin/customizer.php:664 lib/admin/customizer.php:680
+#: lib/admin/customizer.php:705 lib/admin/customizer.php:725
+#: lib/admin/customizer.php:753 lib/admin/customizer.php:770
+#: lib/admin/customizer.php:787 lib/admin/customizer.php:826
+#: lib/admin/customizer.php:844 lib/admin/customizer.php:866
+#: lib/admin/customizer.php:884 lib/admin/customizer.php:903
+#: lib/admin/customizer.php:920 lib/admin/customizer.php:938
+#: lib/admin/customizer.php:983 lib/admin/customizer.php:999
+#: lib/admin/customizer.php:1015 lib/admin/customizer.php:1031
+#: lib/admin/customizer.php:1047 lib/admin/customizer.php:1074
+#: lib/admin/customizer.php:1090 lib/admin/customizer.php:1106
+#: lib/admin/customizer.php:1169 lib/admin/customizer.php:1186
+#: lib/admin/customizer.php:1202 lib/admin/customizer.php:1218
+#: lib/admin/customizer.php:1245 lib/admin/customizer.php:1261
+msgid "Default: %s"
+msgstr "Standaard: %s"
+
+#: lib/admin/customizer.php:185
+msgid "Desktop Container Full Width"
+msgstr "Desktop container volledige breedte"
+
+#: lib/admin/customizer.php:491 lib/admin/customizer.php:493
+#: lib/admin/customizer.php:733 lib/admin/customizer.php:735
+#: lib/admin/customizer.php:1115 lib/admin/customizer.php:1117
+#: lib/admin/customizer.php:1269 lib/admin/customizer.php:1271
+msgid "Typography"
+msgstr "Typografie"
+
+#: lib/admin/customizer.php:403 lib/admin/customizer.php:405
+#: lib/admin/customizer.php:620 lib/admin/customizer.php:622
+#: lib/admin/customizer.php:1055 lib/admin/customizer.php:1057
+#: lib/admin/customizer.php:1226 lib/admin/customizer.php:1228
+msgid "Background Colors"
+msgstr "Achtergrondkleuren"
+
+#: lib/admin/customizer.php:352 lib/admin/customizer.php:354
+#: lib/admin/customizer.php:526 lib/admin/customizer.php:528
+#: lib/admin/customizer.php:964 lib/admin/customizer.php:966
+#: lib/admin/customizer.php:1150 lib/admin/customizer.php:1152
+msgid "Text Colors"
+msgstr "Tekstkleuren"
+
+#: lib/admin/customizer.php:316 lib/admin/customizer.php:318
+#: lib/admin/customizer.php:331
+msgid "Logo"
+msgstr "Logo"
+
+#: lib/admin/customizer.php:163 lib/admin/customizer.php:165
+#: lib/admin/customizer.php:795 lib/admin/customizer.php:797
+#: lib/admin/customizer.php:1126 lib/admin/customizer.php:1128
+msgid "Spacing"
+msgstr "Spacing"
+
+#: lib/admin/customizer.php:955
+msgid "Footer"
+msgstr "Footer"
+
+#: lib/admin/customizer.php:506
+msgid "Body"
+msgstr "Tekst"
+
+#: lib/admin/customizer.php:211
+msgid "Header"
+msgstr "Header"
+
+#: lib/admin/customizer.php:131
+msgid "General"
+msgstr "Standaard"
+
+#: lib/libraries/wp-bootstrap-comments.php:51
+#: template-parts/content/content.php:26 template-parts/post/content.php:25
+msgid "Edit"
+msgstr "Bewerkend"
+
+#: template-parts/content/content.php:17 template-parts/post/content.php:16
+msgid "Pages:"
+msgstr "Pagina's:"
+
+#: comments.php:67
+msgid "Comments are closed."
+msgstr "Reacties zijn gesloten."
+
+#: comments.php:27
+msgctxt "comments title"
+msgid "%1$s Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] "%1$s reactie"
+msgstr[1] "%1$s reacties"
+
+#: archive.php:40 index.php:49 single.php:41
+msgid "Next"
+msgstr "Verder"
+
+#: archive.php:39 index.php:48 single.php:44
+msgid "Previous"
+msgstr "Vorige"
+
+#: geodirectory.php:34 page.php:19 page_blank.php:15 page_full-width.php:18
+#: single.php:24 template-parts/content/content-none.php:4 woocommerce.php:28
+msgid "Sorry, no results were found."
+msgstr "Onze excuses, geen resultaten gevonden."
+
+#: 404.php:12
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Het lijkt erop dat er niets gevonden is op deze locatie. Probeer het eens met een zoekopdracht?"
+
+#: 404.php:11
+msgid "This is somewhat embarrassing, isn&rsquo;t it?"
+msgstr "Dit is een beetje genant, nietwaar?."
+
+#: 404.php:6
+msgid "Not Found"
+msgstr "Niets gevonden"
 
 #. Theme URI of the theme
-#: style.css
 #, gp-priority: low
-msgid "https://wpgeodirectory.com/downloads/directory-theme/"
-msgstr "https://wpgeodirectory.com/downloads/directory-theme/"
+msgid "https://wpgeodirectory.com/downloads/directory-starter/"
+msgstr "https://wpgeodirectory.com/downloads/directory-starter/"
 
 #. Author URI of the theme
-#: style.css
 #, gp-priority: low
-msgid "https://ayecode.io"
-msgstr "https://ayecode.io"
+msgid "https://wpgeodirectory.com/"
+msgstr "https://wpgeodirectory.com/"
 
 #. Author of the theme
-#: style.css
 #, gp-priority: low
-msgid "AyeCode Ltd"
-msgstr "AyeCode Ltd"
+msgid "GeoDirectory Team"
+msgstr "GeoDirectory Team"
+
